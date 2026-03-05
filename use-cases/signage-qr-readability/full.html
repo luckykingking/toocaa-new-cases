@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Readable QR Codes & Professional Signage | TOOCAA</title>
+    <meta name="description"
+        content="Laser-engrave scannable QR codes and professional signage: contrast optimization, minimum module size, edge quality settings, and material selection." />
+    <link rel="canonical" href="https://www.toocaa.com/use-cases/signage-qr-readability/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Readable QR Codes & Professional Signage | TOOCAA" />
+    <meta property="og:description"
+        content="Scannable QR codes, clean text edges, and durable finishes — the complete guide to laser-engraved signage." />
+    <meta property="og:image"
+        content="https://www.toocaa.com/cdn/shop/files/20241201-180837.jpg?v=1733047705&width=1920" />
+    <meta property="og:url" content="https://www.toocaa.com/use-cases/signage-qr-readability/" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Readable QR Codes & Professional Signage" />
+    <meta name="twitter:description"
+        content="Scannable QR codes, clean text edges, and durable finishes — the complete guide to laser-engraved signage." />
+    <meta name="twitter:image"
+        content="https://www.toocaa.com/cdn/shop/files/20241201-180837.jpg?v=1733047705&width=1920" />
+
+    <style>
+        /* ======= Base & Theme Variables ======= */
+        :root {
+            --bg: #0b0c0f;
+            --surface: #12141a;
+            --muted: #a2a7b6;
+            --text: #e7ecf3;
+            --brand: #ff6a00;
+            /* TOOCAA Orange */
+            --brand-2: #ff914d;
+            --danger: #ff6b6b;
+            --link: #9ad1ff;
+            --radius: 14px;
+            --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+            --maxw: 1160px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: radial-gradient(1200px 600px at 60% -10%, rgba(255, 106, 0, .1), transparent), var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: var(--link);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--maxw);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            margin: -1px;
+            border: 0;
+            padding: 0;
+            clip: rect(0 0 0 0);
+            overflow: hidden;
+        }
+
+        /* ======= Header ======= */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            backdrop-filter: saturate(140%) blur(8px);
+            background: rgba(11, 12, 15, .75);
+            border-bottom: 1px solid rgba(255, 255, 255, .06);
+        }
+
+        .topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text);
+            font-weight: 700;
+            letter-spacing: .2px;
+        }
+
+        .logo img {
+            height: 26px;
+            width: auto;
+        }
+
+        nav.breadcrumb {
+            font-size: 14px;
+            color: var(--muted);
+            padding: 8px 0 16px;
+        }
+
+        nav.breadcrumb a {
+            color: var(--muted);
+        }
+
+        nav.breadcrumb span.sep {
+            opacity: .35;
+            margin: 0 6px;
+        }
+
+        /* ======= Hero ======= */
+        .hero {
+            padding: 40px 0 28px;
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 28px;
+        }
+
+        .hero .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: rgba(255, 106, 0, .12);
+            color: #ffb480;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .hero h1 {
+            margin: 12px 0 10px;
+            font-size: clamp(28px, 3.2vw, 44px);
+            line-height: 1.2;
+            letter-spacing: .2px;
+        }
+
+        .hero p.lead {
+            margin: 8px 0 20px;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        .btn {
+            appearance: none;
+            border: 0;
+            border-radius: 12px;
+            padding: 12px 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform .06s ease, box-shadow .2s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn:active {
+            transform: translateY(1px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, rgba(255, 106, 0, .95), rgba(255, 106, 0, .65));
+            color: #111;
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background: #212633;
+            color: var(--text);
+            border: 1px solid rgba(255, 255, 255, .08);
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--link);
+            border: 1px dashed rgba(255, 255, 255, .18);
+        }
+
+        .btn:hover {
+            text-decoration: none;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .hero-media {
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: var(--radius);
+            min-height: 260px;
+            box-shadow: var(--shadow);
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .hero-media::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15, 23, 34, .15), rgba(15, 23, 34, .85));
+            border-radius: var(--radius);
+        }
+
+        .meta-tags {
+            margin-top: 16px;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .chip {
+            border-radius: 999px;
+            background: rgba(255, 255, 255, .06);
+            border: 1px solid rgba(255, 255, 255, .06);
+            padding: 6px 10px;
+            color: #cbd3e3;
+            font-size: 12px;
+        }
+
+        /* ======= Grid Cards ======= */
+        .section {
+            padding: 36px 0;
+            border-top: 1px solid rgba(255, 255, 255, .06);
+        }
+
+        .section h2 {
+            font-size: clamp(20px, 2.4vw, 28px);
+            margin: 0 0 14px;
+        }
+
+        .kpis,
+        .cards {
+            display: grid;
+            gap: 14px;
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: var(--radius);
+            padding: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .card h3 {
+            margin: 6px 0 8px;
+            font-size: 18px;
+        }
+
+        .card p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .card .list {
+            margin: 10px 0 0;
+            padding-left: 18px;
+            color: var(--muted);
+        }
+
+        /* ======= HowTo ======= */
+        .howto {
+            display: grid;
+            gap: 16px;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .steps {
+            counter-reset: step;
+            display: grid;
+            gap: 12px;
+        }
+
+        .step {
+            background: #0f1117;
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 12px;
+            padding: 14px;
+        }
+
+        .step h4::before {
+            counter-increment: step;
+            content: counter(step) ".";
+            margin-right: 8px;
+            color: var(--brand-2);
+        }
+
+        .step h4 {
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+
+        .step p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 14.5px;
+        }
+
+        .note {
+            font-size: 14px;
+            color: var(--muted);
+            padding: 12px 16px;
+            border-left: 3px solid var(--brand);
+            background: rgba(255, 106, 0, .08);
+            border-radius: 8px;
+            margin-top: 16px;
+        }
+
+        /* ======= Tables / FAQ ======= */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border-bottom: 1px dashed rgba(255, 255, 255, .08);
+            padding: 10px 8px;
+            text-align: left;
+        }
+
+        th {
+            color: #dfe7f5;
+            font-weight: 700;
+        }
+
+        .faq .qa {
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 12px;
+            margin-bottom: 10px;
+            background: #0f1117;
+        }
+
+        .faq summary {
+            cursor: pointer;
+            padding: 14px 16px;
+            font-weight: 700;
+        }
+
+        .faq .answer {
+            padding: 0 16px 14px;
+            color: var(--muted);
+        }
+
+        /* ======= Aside & Footer ======= */
+        aside.sidebar {
+            background: rgba(255, 255, 255, .02);
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: var(--radius);
+            padding: 16px;
+        }
+
+        footer {
+            padding: 40px 0 60px;
+            color: var(--muted);
+        }
+
+        /* ======= Responsive ======= */
+        @media (max-width: 980px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .howto {
+                grid-template-columns: 1fr;
+            }
+
+            .kpis,
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container topbar">
+            <a class="logo" href="../../index.html">
+                <img src="https://www.toocaa.com/cdn/shop/files/logo.png?v=1760693299&width=150" alt="TOOCAA" />
+                <span>TOOCAA</span>
+            </a>
+            <nav class="nav" aria-label="Secondary Navigation">
+                <a href="../../use-cases/index.html">Use Cases</a>
+                &nbsp;&nbsp;<a href="../../materials/index.html">Materials</a>
+                &nbsp;&nbsp;<a href="https://www.toocaa.com/products/toocaa-l2-laser-engraver-cutter" target="_blank">L2
+                    Series</a>
+            </nav>
+        </div>
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="../../index.html">Home</a><span class="sep">/</span>
+                <a href="../../use-cases/index.html">Use Cases</a><span class="sep">/</span>
+                <span aria-current="page">Signage & QR Readability</span>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- ======= Back link ======= -->
+        <div style="margin-bottom: 20px;">
+            <a href="index.html" class="btn btn-ghost"
+                style="padding-left:0; border:none; padding-top:0; padding-bottom:0;">← Back to Prototype Frame</a>
+        </div>
+
+        <!-- ======= Hero ======= -->
+        <section class="hero">
+            <div>
+                <span class="badge">Use‑case · Signage / QR</span>
+                <h1>Readable QR Codes & Professional Signage (Full Page)</h1>
+                <p class="lead">Scannable QR codes, clean text edges, and durable finishes — the complete guide to
+                    laser-engraved signage that works in the real world.</p>
+                <div class="cta" role="group" aria-label="Primary Actions">
+                    <a class="btn btn-primary" href="../../downloads/Adjustable-Jig-Base-01.svg" download>Download Test
+                        Patterns</a>
+                    <a class="btn btn-secondary" href="https://www.toocaa.com/products/toocaa-l2-laser-engraver-cutter"
+                        target="_blank" rel="noopener">Explore TOOCAA L2</a>
+                    <a class="btn btn-ghost" href="#demo">Request Sample</a>
+                </div>
+                <div class="meta-tags" aria-label="Keywords">
+                    <span class="chip">laser engrave QR code</span>
+                    <span class="chip">scannable QR code</span>
+                    <span class="chip">anodized aluminum</span>
+                    <span class="chip">laser signage</span>
+                    <span class="chip">clean edge engraving</span>
+                </div>
+            </div>
+            <div class="hero-media"
+                style="background-image:url('https://www.toocaa.com/cdn/shop/files/20241201-180837.jpg?v=1733047705&width=1920')"
+                aria-label="Example of laser-engraved signage">
+            </div>
+        </section>
+
+        <!-- ======= Benefits ======= -->
+        <section class="section" id="benefits" aria-labelledby="benefits-title">
+            <h2 id="benefits-title">Why contrast & module size matter</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>High Contrast Scanning</h3>
+                    <p>Sufficient contrast between engraved and non-engraved areas ensures fast scanning. Avoid low
+                        contrast materials without paint filling.</p>
+                </article>
+                <article class="card">
+                    <h3>Minimum Module Size</h3>
+                    <p>QR scanning algorithms require crisp edges. Keep each QR module ≥0.5mm. Error correction should
+                        be at Level H (30%).</p>
+                </article>
+                <article class="card">
+                    <h3>Durable & Weatherproof</h3>
+                    <p>Choose anodized aluminum and stainless steel for outdoor signs, offering natural weather
+                        resistance with laser precision.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ======= Configuration ======= -->
+        <section class="section" id="config" aria-labelledby="config-title">
+            <h2 id="config-title">Recommended Configuration</h2>
+            <div
+                style="border-radius: var(--radius); overflow: hidden; margin-bottom: 24px; border: 1px solid rgba(255,255,255,0.08); box-shadow: var(--shadow);">
+                <img src="https://www.toocaa.com/cdn/shop/files/Frame_422561-156889.jpg?v=1731200323&width=2000"
+                    alt="TOOCAA L2 Laser setup" style="width: 100%; display: block; height: auto;" />
+            </div>
+            <div class="cards">
+                <article class="card">
+                    <h3>Precision Setup (Standard)</h3>
+                    <p>TOOCAA L2 10W + Air Assist</p>
+                    <ul class="list">
+                        <li>10W module provides excellent detail for QR codes.</li>
+                        <li>Air assist prevents charring and keeps edges clean.</li>
+                    </ul>
+                    <p><a href="https://www.toocaa.com/products/toocaa-l2-laser-engraver-cutter">View L2 10W Kit →</a>
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>Production Setup (Pro)</h3>
+                    <p>TOOCAA L2 40W + Honeycomb Bed</p>
+                    <ul class="list">
+                        <li>Cut acrylic and hardwood blanks up to 5mm efficiently.</li>
+                        <li>Honeycomb provides optimal exhaust and flat support.</li>
+                    </ul>
+                    <p><a href="https://www.toocaa.com/products/toocaa-l2-40w-diode-laser-module">View 40W Module →</a>
+                    </p>
+                </article>
+                <aside class="card">
+                    <h3>Air Assist is Critical</h3>
+                    <p>Air assist prevents smoke from blurring fine QR module edges, maximizing readability.</p>
+                    <p><a href="https://www.toocaa.com/products/toocaa-air-assist-kit-for-l2">View Air Assist →</a></p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ======= HowTo ======= -->
+        <section class="section" id="howto" aria-labelledby="howto-title">
+            <h2 id="howto-title">HowTo: Engrave a scannable QR code</h2>
+            <div class="howto">
+                <div class="steps" role="list">
+                    <article class="step" role="listitem">
+                        <h4>Generate High-Error Correction QR</h4>
+                        <p>Generate a QR code with <strong>Error Correction Level H (30%)</strong>. Export it as an SVG
+                            or a high-res PNG (≥300 DPI).</p>
+                    </article>
+                    <article class="step" role="listitem">
+                        <h4>Determine Minimum Size</h4>
+                        <p>Size each module to be <strong>≥0.5mm</strong>. A V2 QR code (25x25) requires a minimum of
+                            12.5x12.5mm.</p>
+                    </article>
+                    <article class="step" role="listitem">
+                        <h4>Ensure a Quiet Zone</h4>
+                        <p>Import into TOOCAA Studio. Leave a <strong>quiet zone</strong> of at least 4 modules of blank
+                            space around the QR code.</p>
+                    </article>
+                    <article class="step" role="listitem">
+                        <h4>Engrave & Scan Test</h4>
+                        <p>Use anodized aluminum. Recommend: 70% power / 3000 mm/min / 1 pass with Air Assist. Always
+                            test with 3 phones at different limits.</p>
+                    </article>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 16px;">
+                    <aside class="note" style="margin-top: 0;">
+                        <strong>Pro Tip:</strong> If scanning fails on dark materials, try <strong>inverting</strong>
+                        the QR
+                        code (engraving the background, leaving the QR code modules raised) to match what phone cameras
+                        expect (dark modules on light background).
+                    </aside>
+                    <div
+                        style="border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(255,255,255,0.08); box-shadow: var(--shadow); background: #0f1117; flex: 1; min-height: 200px;">
+                        <img src="https://www.toocaa.com/cdn/shop/files/20241201-175438.jpg?v=1733046861&width=1000"
+                            alt="Engraving process example"
+                            style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= Materials ======= -->
+        <section class="section" id="materials" aria-labelledby="materials-title">
+            <h2 id="materials-title">Material Contrast Suggestions</h2>
+            <p class="note">Find material parameter starting points in our Materials Setting Library.</p>
+            <table aria-describedby="materials-desc">
+                <caption id="materials-desc" class="sr-only">Materials and Settings Link</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Material</th>
+                        <th scope="col">Contrast Result</th>
+                        <th scope="col">Notes</th>
+                        <th scope="col">Settings</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Anodized Aluminum</td>
+                        <td>Excellent (White on Dark)</td>
+                        <td>Highest contrast available for QR codes. Scratch resistant.</td>
+                        <td><a href="../../materials/index.html">View Parameters →</a></td>
+                    </tr>
+                    <tr>
+                        <td>Painted Wood</td>
+                        <td>Very Good (Light on Dark)</td>
+                        <td>Highly readable if the paint is dark and the wood underneath is very light.</td>
+                        <td><a href="../../materials/index.html">View Parameters →</a></td>
+                    </tr>
+                    <tr>
+                        <td>Clear/Light Wood</td>
+                        <td>Poor (Brown on Cream)</td>
+                        <td>Often lacks the contrast needed for reliable fast scanning. Avoid.</td>
+                        <td><a href="../../materials/index.html">View Parameters →</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ======= FAQ ======= -->
+        <section class="section faq" id="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Common Questions</h2>
+
+            <details class="qa">
+                <summary>What is the minimum QR code size for laser engraving?</summary>
+                <div class="answer">For reliable scanning, each QR module (smallest square) should be at least 0.5mm.
+                    For a standard Version 2 QR code (25×25 modules), that means minimum 12.5×12.5mm total size. Test
+                    with your phone camera from the expected scanning distance.</div>
+            </details>
+
+            <details class="qa">
+                <summary>My laser-engraved QR code won't scan — what went wrong?</summary>
+                <div class="answer">Common causes: insufficient contrast between engraved and non-engraved areas,
+                    modules too small for the engraving resolution, or charring that blurs module edges. Increase QR
+                    size, optimize power/speed for clean contrast, and ensure your error correction level is set to H
+                    (30%).</div>
+            </details>
+
+            <details class="qa">
+                <summary>Which material gives the best QR code contrast?</summary>
+                <div class="answer">Anodized aluminum gives the highest contrast (white mark on dark surface).
+                    Painted/lacquered wood also works well — the laser removes the paint to reveal lighter wood beneath.
+                    Avoid raw light-colored wood as the contrast is often too low.</div>
+            </details>
+
+            <details class="qa">
+                <summary>Can laser-engraved signs be used outdoors?</summary>
+                <div class="answer">Yes, with the right material. Anodized aluminum and stainless steel are naturally
+                    weather-resistant. For wooden signs, apply a UV-resistant clear coat after engraving. Acrylic signs
+                    work outdoors but may yellow over time in direct sunlight.</div>
+            </details>
+        </section>
+
+        <!-- ======= Sidebar ======= -->
+        <section class="section" aria-label="Resources & CTAs">
+            <div class="cards" id="demo">
+                <aside class="sidebar">
+                    <h3>Downloads</h3>
+                    <ul class="list">
+                        <li><a href="../../downloads/Adjustable-Jig-Base-01.svg" download>QR Test Pattern Generator</a>
+                        </li>
+                        <li><a href="../../downloads/TOOCAA-Array-Test-Template.csv" download>Settings Array
+                                Template</a></li>
+                    </ul>
+                </aside>
+                <aside class="sidebar">
+                    <h3>Related Use Cases</h3>
+                    <ul class="list">
+                        <li><a href="../../use-cases/small-business-batch/index.html">Small Business Batch
+                                Production</a></li>
+                        <li><a href="../../use-cases/packaging-branding/index.html">Packaging & Branding</a></li>
+                    </ul>
+                </aside>
+                <aside class="sidebar">
+                    <h3>Contact Us</h3>
+                    <ul class="list">
+                        <li><a href="https://www.toocaa.com/pages/contact" target="_blank" rel="noopener">Request a
+                                Sample</a></li>
+                        <li><a href="https://www.toocaa.com/pages/help-center-for-toocaa" target="_blank"
+                                rel="noopener">Get Technical Support</a></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© <span id="y"></span> TOOCAA. This is a prototype page demonstrating structured content & design
+                systems.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('y').textContent = new Date().getFullYear();
+
+        document.querySelectorAll('.faq details').forEach((el) => {
+            el.addEventListener('toggle', () => {
+                if (el.open) {
+                    document.querySelectorAll('.faq details').forEach((other) => {
+                        if (other !== el) other.removeAttribute('open');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
